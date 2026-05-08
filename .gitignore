@@ -1,0 +1,8 @@
+course_registration
+course_registration.exe
+test
+*.o
+*.obj
+*.exe
+*.out
+*.log
